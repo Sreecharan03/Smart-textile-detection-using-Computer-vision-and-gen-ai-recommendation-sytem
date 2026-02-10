@@ -38,7 +38,7 @@ CLASSIFICATION_MODEL_PATH = "runs/classify/fabric_defect_cls2/weights/best.pt"
 DETECTION_MODEL_PATH = "runs/detect/fabric_defect_det/weights/best.pt"
 
 # Gemini API Configuration
-GEMINI_API_KEY = "AIzaSyCj5jhcoFTeYPcnAZa4-rwBj8VpstDzwNo"
+GEMINI_API_KEY = "AIzaSyCj5jhcoFTeYPcnAZa4-rwBj8VpstDzwNoaass"
 genai.configure(api_key=GEMINI_API_KEY)
 
 # Initialize FastAPI
